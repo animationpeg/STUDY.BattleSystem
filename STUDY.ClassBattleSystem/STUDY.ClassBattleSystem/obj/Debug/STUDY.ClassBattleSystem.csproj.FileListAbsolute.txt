@@ -1,0 +1,7 @@
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\obj\Debug\STUDY.ClassBattleSystem.csproj.AssemblyReference.cache
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\obj\Debug\STUDY.ClassBattleSystem.csproj.CoreCompileInputs.cache
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\bin\Debug\STUDY.ClassBattleSystem.exe.config
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\bin\Debug\STUDY.ClassBattleSystem.exe
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\bin\Debug\STUDY.ClassBattleSystem.pdb
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\obj\Debug\STUDY.ClassBattleSystem.exe
+G:\Users\Phil-J\Documents\2025_Coding\projects\CodersCat\ClassBattleSystem\STUDY.ClassBattleSystem\STUDY.ClassBattleSystem\obj\Debug\STUDY.ClassBattleSystem.pdb
